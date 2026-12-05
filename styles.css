@@ -1,0 +1,41 @@
+:root {
+  color-scheme: light;
+  font-family: "Instrument Sans", system-ui, sans-serif;
+  color: #18283a;
+  background: #f2f5f7;
+}
+body {
+  margin: 0;
+  line-height: 1.6;
+}
+main {
+  box-sizing: border-box;
+  width: min(100%, 46rem);
+  margin: 0 auto;
+  padding: 1.25rem clamp(1rem, 5vw, 3rem) 2.5rem;
+  background: #fff;
+}
+header {
+  padding: 1rem 0;
+  border-bottom: 3px solid #235683;
+}
+h1, h2 {
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+h1 { font-size: clamp(1.8rem, 5.5vw, 2.75rem); }
+h2 { font-size: 1.35rem; }
+p, a { overflow-wrap: anywhere; }
+a { color: #134e80; text-underline-offset: .2em; }
+.subtitle { color: #344f6a; }
+.draft {
+  padding: .65rem 1rem;
+  background: #fff0cc;
+  color: #52321b;
+}
+section { margin-top: 1.65rem; }
+footer {
+  margin-top: 2rem;
+  border-top: 1px solid #cad6e0;
+  padding-top: 1rem;
+}
